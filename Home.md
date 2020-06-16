@@ -1,1 +1,3 @@
-Welcome to the kmnk wiki!
+くまんく
+
+[趣味](趣味)
